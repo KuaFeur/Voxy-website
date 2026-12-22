@@ -1,5 +1,5 @@
-@font-face{font-family:Gabarito;src:url(/fonts/gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
-@font-face{font-family:Gabarito;src:url(/fonts/gabarito-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2C60-2C7F}
+@font-face{font-family:Gabarito;src:url(fonts/gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Gabarito;src:url(fonts/gabarito-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2C60-2C7F}
 
 :root{
   --violet:#5A1FD1;
@@ -31,7 +31,7 @@ a{color:inherit;text-underline-offset:.2em}
 .hero{background:var(--violet);color:#fff;overflow:hidden}
 .top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.4rem}
 .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.35rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
-.logo{width:34px;fill:#fff}
+.logo{width:34px;height:auto;fill:#fff}
 .logo-y{fill:var(--jaune)}
 .top nav{display:flex;gap:1.75rem;font-size:1.05rem}
 .top nav a{text-decoration:none;padding-block:.4rem}
@@ -79,7 +79,7 @@ h1{font-size:clamp(2.6rem,5.3vw,4.2rem);font-weight:900;line-height:1;text-wrap:
 .roubaix dl{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin-top:2rem}
 .roubaix dt{font-size:1rem}
 .roubaix dd{font-weight:700;font-size:1.3rem}
-.chip{width:clamp(190px,25vw,290px)}
+.chip{height:auto;width:clamp(190px,25vw,290px)}
 .pins{stroke:var(--encre);stroke-width:8;stroke-linecap:round}
 .die{fill:var(--violet)}
 .lid{fill:var(--brume)}
@@ -125,7 +125,7 @@ textarea::placeholder{color:#6A5793;opacity:1}
 @media (max-width:860px){
   .hero-in,.project{grid-template-columns:1fr}
   .roubaix{grid-template-columns:1fr}
-  .chip{justify-self:center}
+  .chip{height:auto;justify-self:center}
   .hosts-in{grid-template-columns:1fr 1fr}
   .hosts h2{grid-column:1/-1}
   .paris{grid-template-columns:1fr}
